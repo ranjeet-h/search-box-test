@@ -1,5 +1,7 @@
 # GitHub User Search
 
+Live Demo: [https://search-box-test-three.vercel.app/](https://search-box-test-three.vercel.app/)
+
 This project is a high-performance, real-time search interface for finding GitHub users. It's built with advanced optimizations to ensure a smooth and responsive user experience, even under heavy use.
 
 ## Features
