@@ -35,8 +35,8 @@ Follow these instructions to get the project up and running on your local machin
 
 1.  Clone the repository:
     ```sh
-    git clone https://github.com/your-username/your-repo-name.git
-    cd your-repo-name
+    git clone https://github.com/ranjeet-h/search-box-test.git
+    cd search-box-test
     ```
 
 2.  Install the dependencies:
