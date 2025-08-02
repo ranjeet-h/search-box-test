@@ -74,10 +74,6 @@ export default function App() {
     imageLoadingRef.current.delete(src);
   }, []);
 
-  const handleImageError = useCallback((e: React.SyntheticEvent<HTMLImageElement>) => {
-    const target = e.target as HTMLImageElement;
-    target.src = `https://github.com/identicons/${target.alt.split(' ')[0]}.png`;
-  }, []);
 
   // Memoized debounce function with caching and rate limiting
   const debouncedSearch = useMemo(
@@ -235,7 +231,6 @@ export default function App() {
                 className="avatar-image"
                 loading="lazy"
                 onLoad={() => handleImageLoad(item.image)}
-                onError={handleImageError}
               />
             </div>
             <div className="name">{item.name}</div>
@@ -248,7 +243,7 @@ export default function App() {
         )}
       </>
     );
-  }, [searchResults, visibleCount, handleImageLoad, handleImageError, loadMoreResults]);
+  }, [searchResults, visibleCount, handleImageLoad, loadMoreResults]);
 
   const hasDropdown = showSuggestions || searchResults || isLoading;
 
@@ -281,8 +276,3 @@ export default function App() {
   );
 }
 
-
-// debounce
-// scrolling vertu
-// caching
-// 
